@@ -213,5 +213,17 @@ Všetky ostatné bubliny sú pod 15 slov. Príbeh je lokalizačne nenáročný; 
 3. L3: poznámka ⁴ (Jonáš) a poznámka ⁹ (otázka „kto je to?“ ako oblúk celého Marka) ako výklad, nie denominačná náuka.
 4. Všetky „[cit.]“ pasáže nahradiť schváleným prekladom alebo potvrdiť vlastný preklad.
 
-## Ukážkové panely
-Vrcholový záber K7 existuje pre všetky tri úrovne ako schválená štýlová ukážka (`vizual/L1-deti-utisenie-burky.jpg`, `L2A-teenageri-ligne-claire.jpg`, `L3A-dospeli-akvarel.jpg`). Pre tento scenár sa odporúča dogenerovať K3 (spiaci Ježiš na poduške) a K8 (veľké ticho) v troch úrovniach, lebo práve tie dva zábery nesú tón každej úrovne.
+## Ukážkové panely (doplnené 25. 12. 2026)
+
+Priečinok `vizual/`, porovnávacia strana `08-ukazkove-panely-utisenie-burky.html`.
+
+| Úroveň | K3 spánok | K7 „Mlč! Utíš sa!“ (skôr schválené) | K8 veľké ticho |
+|---|---|---|---|
+| L1 | `UB-L1-spanok.jpg` | `L1-deti-utisenie-burky.jpg` | `UB-L1-ticho.jpg` |
+| L2 | `UB-L2-spanok.jpg` | `L2A-teenageri-ligne-claire.jpg` | `UB-L2-ticho.jpg` |
+| L3 | `UB-L3-spanok.jpg` | `L3A-dospeli-akvarel.jpg` | `UB-L3-ticho.jpg` |
+
+Poznámky pre ilustrátora:
+- L1 K3: holubica Mira má mať krídlo pred zobákom („Pššt“), v skici len sedí.
+- L2 K8: chýba humorný detail, že Andrej ešte vylieva vodu.
+- L3 K7: more je v schválenej skici už takmer pokojné. Vo finálnej kresbe má mať ešte vlny, aby vynikol kontrast s K8.
